@@ -21,6 +21,15 @@ Based in the San Francisco Bay Area and completing an M.S. in Business Analytics
 - **Contribute:** [contribution guide](https://github.com/aliraza2025/receipts/blob/main/CONTRIBUTING.md) and [roadmap](https://github.com/aliraza2025/receipts/blob/main/ROADMAP.md). Useful contributions include reproducible failure cases, documented compatibility checks, and sourced examples.
 - **Current scope:** an early-stage developer tool. Repository checks validate structure and utility behavior; they do not establish model accuracy, adoption, or ecosystem dependence.
 
+## Upstream patches submitted for review
+
+| Project | Contribution | Local validation |
+|---|---|---|
+| [GrowthBook Python #178](https://github.com/growthbook/growthbook-python/pull/178) | Correct typed-client generation for a valid feature named `encryptedFeatures` | 1,955 SDK tests passed, plus typing and lint checks |
+| [Ragas #3212](https://github.com/vibrantlabsai/ragas/pull/3212) | Restore metric scores and explanations after a Pydantic JSON round trip | Full CI: 975 tests passed, 104 skipped; formatting, lint, and type checks passed |
+
+Both patches include reproductions, regression tests, and AI-assistance disclosure. Review and merge status are available in the linked PRs; submitted work is distinct from accepted contributions.
+
 ## AI and product prototypes
 
 | Project | What to inspect | Evidence boundary |

@@ -1,12 +1,35 @@
 # Ali Raza
 
-**Product Manager | Data Analyst | AI Builder**
+**Product Manager | AI Builder | Maintainer of Receipts**
 
-I turn ambiguous business problems into shipped products, analytical models, and clear go-to-market decisions. My work combines product discovery, AI prototyping, data analysis, and hands-on implementation.
+I build AI product prototypes and maintain [Receipts](https://github.com/aliraza2025/receipts), an MIT-licensed collection of evidence-first product management skills for AI coding agents. My work connects product discovery, implementation, evaluation, and measurable decisions.
 
 Based in the San Francisco Bay Area and completing an M.S. in Business Analytics at California State University, East Bay.
 
 [Portfolio](https://alirazaai.page/) | [Work with me](https://alirazaai.page/services) | [Field notes](https://alirazaai.page/notes/) | [LinkedIn](https://www.linkedin.com/in/ali-raza-2548880/) | [Email](mailto:axraza55@gmail.com)
+
+---
+
+## Open Source: Receipts
+
+**Maintainer and author · MIT license · Six skills for Claude Code, Codex, and Cursor**
+
+[Receipts](https://github.com/aliraza2025/receipts) helps product documents distinguish sourced claims, scoped measurements, assumptions, and unsupported statements. It covers PRDs, metric definitions, experiment plans, AI evaluation criteria, and launch copy.
+
+- **My contribution:** skill instructions, worked examples, the installer, a Python experiment-planning utility, validation, and maintenance, with AI-assisted implementation.
+- **Inspect the work:** [skills](https://github.com/aliraza2025/receipts/tree/main/skills), [worked claim audit](https://github.com/aliraza2025/receipts/blob/main/examples/claim-receipts-on-this-readme.md), [CI checks](https://github.com/aliraza2025/receipts/actions), and [releases](https://github.com/aliraza2025/receipts/releases).
+- **Contribute:** [contribution guide](https://github.com/aliraza2025/receipts/blob/main/CONTRIBUTING.md) and [roadmap](https://github.com/aliraza2025/receipts/blob/main/ROADMAP.md). Useful contributions include reproducible failure cases, documented compatibility checks, and sourced examples.
+- **Current scope:** an early-stage developer tool. Repository checks validate structure and utility behavior; they do not establish model accuracy, adoption, or ecosystem dependence.
+
+## AI and product prototypes
+
+| Project | What to inspect | Evidence boundary |
+|---|---|---|
+| [Raasta](https://github.com/aliraza2025/serviceops-agent) | Human-reviewed workflow, GrowthBook assignment, PostHog SDK transport, and an [experiment plan](https://alirazaai.page/notes/raasta-product-experiment) | Synthetic delivery checks; no measured conversion uplift |
+| [Raza Mentor](https://github.com/aliraza2025/raza-mentor) | Source-grounded practice with a local DeepTutor BM25 component | Retrieval prototype; no measured learning improvement |
+| [Parakh](https://github.com/aliraza2025/agent-release-lab) | Evaluation fixtures, local deterministic Opik metrics, and failure cases | Fixture results; no full Opik backend or production-quality claim |
+
+Original application code and product decisions are distinguished from credited upstream libraries in each repository. These independent prototypes are separate from employers' private systems.
 
 ---
 
@@ -22,16 +45,6 @@ Short-form videos often spread faster than viewers can verify them. I built Cred
 - **Output:** Compact credibility results covering misinformation, scam, AI-content, manipulation, confidence, and evidence quality
 
 [Live Demo](https://crediclip-axraza-msba.fly.dev/) | [Portfolio Case Study](https://alirazaai.page/crediclip) | [Technical Article](https://alirazaai.page/notes/crediclip-data-plane) | [Source Code](https://github.com/aliraza2025/CrediClip)
-
----
-
-## Open Source: Receipts
-
-**Evidence-first PM skills for Claude Code, Codex, and Cursor**
-
-Six agent skills that make PRDs, metrics, experiment readouts, AI evaluations, and launch copy say where each claim comes from and what each number does not prove. Each one writes down a method from my own work, including CrediClip's readiness gates and the Raasta experiment plan.
-
-[Repository](https://github.com/aliraza2025/receipts) | [Projects](https://alirazaai.page/projects#open-source)
 
 ---
 

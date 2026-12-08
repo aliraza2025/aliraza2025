@@ -27,8 +27,9 @@ Based in the San Francisco Bay Area and completing an M.S. in Business Analytics
 |---|---|---|
 | [GrowthBook Python #178](https://github.com/growthbook/growthbook-python/pull/178) | Correct typed-client generation for a valid feature named `encryptedFeatures` | 1,955 SDK tests passed, plus typing and lint checks |
 | [Ragas #3212](https://github.com/vibrantlabsai/ragas/pull/3212) | Restore metric scores and explanations after a Pydantic JSON round trip | Full CI: 975 tests passed, 104 skipped; formatting, lint, and type checks passed |
+| [Ragas #3213](https://github.com/vibrantlabsai/ragas/pull/3213) | Prevent cached results from leaking between same-named functions in different modules | Full CI: 952 tests passed, 104 skipped; sync/async regression tests and cache migration notes |
 
-Both patches include reproductions, regression tests, and AI-assistance disclosure. Review and merge status are available in the linked PRs; submitted work is distinct from accepted contributions.
+These patches include reproductions, regression tests, and AI-assistance disclosure. Review and merge status are available in the linked PRs; submitted work is distinct from accepted contributions.
 
 ## AI and product prototypes
 
